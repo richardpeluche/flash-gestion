@@ -1990,3 +1990,17 @@ if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){
   navigator.serviceWorker.addEventListener('controllerchange',function(){ if(recargado || !habia) return; recargado=true; location.reload(); });
 }
 })();
+
+/* Dic-2026: GitHub Pages está bloqueado en Ecuador (orden Senadi). Aviso de la nueva dirección. */
+(function(){
+  if(location.hostname!=='richardpeluche.github.io') return;
+  function m(){
+    var d=document.createElement('div');
+    d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#1B1D2E;color:#fff;font:600 14px/1.4 system-ui,sans-serif;padding:12px 14px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;box-shadow:0 -4px 16px rgba(0,0,0,.25)';
+    d.textContent='Flash se mudó a una nueva dirección. Ábrela ahí e inicia sesión: tus datos te esperan. ';
+    var a=document.createElement('a'); a.href='https://ricchary.com/flash/'; a.textContent='Abrir nueva dirección';
+    a.style.cssText='background:#fff;color:#1B1D2E;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:800';
+    d.appendChild(a); document.body.appendChild(d);
+  }
+  if(document.body) m(); else document.addEventListener('DOMContentLoaded', m);
+})();
